@@ -1,0 +1,3 @@
+/Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/api-gateway/src/main/java/com/aura/gateway/ApiGatewayApplication.java
+/Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/api-gateway/src/main/java/com/aura/gateway/filter/AuthFilter.java
+/Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/api-gateway/src/main/java/com/aura/gateway/security/JwtTokenProvider.java

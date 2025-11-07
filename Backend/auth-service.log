@@ -1,0 +1,121 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.aura:auth-service >------------------------
+[INFO] Building auth-service 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.0:run (default-cli) > test-compile @ auth-service >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ auth-service ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ auth-service ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ auth-service ---
+[INFO] skip non existing resourceDirectory /Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/auth-service/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ auth-service ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.2.0:run (default-cli) < test-compile @ auth-service <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.0:run (default-cli) @ auth-service ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2025-11-07T18:30:25.314+05:30  INFO 76018 --- [auth-service] [           main] com.aura.auth.AuthServiceApplication     : Starting AuthServiceApplication using Java 21.0.8 with PID 76018 (/Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/auth-service/target/classes started by yasiru in /Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/auth-service)
+2025-11-07T18:30:25.315+05:30  INFO 76018 --- [auth-service] [           main] com.aura.auth.AuthServiceApplication     : The following 1 profile is active: "dev"
+2025-11-07T18:30:25.571+05:30  INFO 76018 --- [auth-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-07T18:30:25.593+05:30  INFO 76018 --- [auth-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 1 JPA repository interface.
+2025-11-07T18:30:25.827+05:30  INFO 76018 --- [auth-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-11-07T18:30:25.831+05:30  INFO 76018 --- [auth-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-07T18:30:25.831+05:30  INFO 76018 --- [auth-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-11-07T18:30:25.860+05:30  INFO 76018 --- [auth-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-07T18:30:25.861+05:30  INFO 76018 --- [auth-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 529 ms
+2025-11-07T18:30:25.877+05:30  INFO 76018 --- [auth-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-07T18:30:25.966+05:30  INFO 76018 --- [auth-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:authdb user=SA
+2025-11-07T18:30:25.967+05:30  INFO 76018 --- [auth-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-07T18:30:25.972+05:30  INFO 76018 --- [auth-service] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:authdb'
+2025-11-07T18:30:26.026+05:30  INFO 76018 --- [auth-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-07T18:30:26.050+05:30  INFO 76018 --- [auth-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-11-07T18:30:26.072+05:30  INFO 76018 --- [auth-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-07T18:30:26.187+05:30  INFO 76018 --- [auth-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-07T18:30:26.208+05:30  WARN 76018 --- [auth-service] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-07T18:30:26.567+05:30  INFO 76018 --- [auth-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    drop table if exists users cascade 
+Hibernate: 
+    create table users (
+        created_at timestamp(6),
+        id bigint generated by default as identity,
+        updated_at timestamp(6),
+        email varchar(255) not null unique,
+        password varchar(255) not null,
+        role varchar(255) not null,
+        username varchar(255) not null unique,
+        primary key (id)
+    )
+2025-11-07T18:30:26.586+05:30  INFO 76018 --- [auth-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-07T18:30:26.755+05:30  WARN 76018 --- [auth-service] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-07T18:30:26.765+05:30  WARN 76018 --- [auth-service] [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 956b15ad-c1a7-47a5-b88e-05a03d5f5558
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-11-07T18:30:26.885+05:30  INFO 76018 --- [auth-service] [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@2b85edc7, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2bf45b7c, org.springframework.security.web.context.SecurityContextHolderFilter@530e08a7, org.springframework.security.web.header.HeaderWriterFilter@52a2e2fb, org.springframework.web.filter.CorsFilter@2559f65c, org.springframework.security.web.authentication.logout.LogoutFilter@7e4dddee, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@19542115, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@3da30ce5, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@490704a5, org.springframework.security.web.session.SessionManagementFilter@1e34840f, org.springframework.security.web.access.ExceptionTranslationFilter@36e358de, org.springframework.security.web.access.intercept.AuthorizationFilter@8a11a19]
+2025-11-07T18:30:26.996+05:30  INFO 76018 --- [auth-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path ''
+2025-11-07T18:30:27.003+05:30  INFO 76018 --- [auth-service] [           main] com.aura.auth.AuthServiceApplication     : Started AuthServiceApplication in 1.849 seconds (process running for 1.993)
+2025-11-07T18:31:25.887+05:30  INFO 76018 --- [auth-service] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-07T18:31:25.888+05:30  INFO 76018 --- [auth-service] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-07T18:31:25.890+05:30  INFO 76018 --- [auth-service] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-11-07T18:31:25.896+05:30  WARN 76018 --- [auth-service] [nio-8081-exec-1] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/api/auth/health' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+Hibernate: 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.username=? 
+    fetch
+        first ? rows only
+Hibernate: 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    fetch
+        first ? rows only
+Hibernate: 
+    insert 
+    into
+        users
+        (created_at, email, password, role, updated_at, username, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.password,
+        u1_0.role,
+        u1_0.updated_at,
+        u1_0.username 
+    from
+        users u1_0 
+    where
+        u1_0.username=?

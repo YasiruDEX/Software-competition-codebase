@@ -1,0 +1,12 @@
+/Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/auth-service/src/main/java/com/aura/auth/AuthServiceApplication.java
+/Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/auth-service/src/main/java/com/aura/auth/config/SecurityConfig.java
+/Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/auth-service/src/main/java/com/aura/auth/controller/AuthController.java
+/Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/auth-service/src/main/java/com/aura/auth/dto/AuthResponse.java
+/Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/auth-service/src/main/java/com/aura/auth/dto/LoginRequest.java
+/Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/auth-service/src/main/java/com/aura/auth/dto/SignUpRequest.java
+/Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/auth-service/src/main/java/com/aura/auth/dto/ValidateTokenRequest.java
+/Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/auth-service/src/main/java/com/aura/auth/dto/ValidateTokenResponse.java
+/Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/auth-service/src/main/java/com/aura/auth/entity/User.java
+/Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/auth-service/src/main/java/com/aura/auth/repository/UserRepository.java
+/Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/auth-service/src/main/java/com/aura/auth/security/JwtTokenProvider.java
+/Users/yasiru/Documents/Sem 7/Software-design-competition/Codebase/Backend/auth-service/src/main/java/com/aura/auth/service/AuthService.java
